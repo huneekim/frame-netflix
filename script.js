@@ -151,12 +151,18 @@
  var wrap=$("stageWrap"),stage=$("stage");
  function fit(){
   var sw=parseFloat(getComputedStyle(document.documentElement).getPropertyValue("--sidebar-w"))||416;
-  var avail=document.documentElement.clientWidth-(sw+24)-16;
+  var closed=document.body.classList.contains("sidebar-closed");
+   var avail=closed?document.documentElement.clientWidth-32:document.documentElement.clientWidth-(sw+24)-16;
   var W=417;var k=Math.max(.25,Math.min(1,avail/W));
   stage.style.transform="scale("+k+")";
   wrap.style.width=(W*k)+"px";wrap.style.height=(876*k)+"px";
  }
  window.addEventListener("resize",fit);fit();
+ (function(){
+  var sb=document.querySelector(".sidebar"),ob=$("openBtn");
+  $("closeBtn").addEventListener("click",function(){sb.hidden=true;ob.hidden=false;document.body.classList.add("sidebar-closed");fit()});
+  ob.addEventListener("click",function(){sb.hidden=false;ob.hidden=true;document.body.classList.remove("sidebar-closed");fit()});
+ })();
  fill();render();
 
  // ===== 밝은 화면 / 어두운 화면 모드 =====
