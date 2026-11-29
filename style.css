@@ -16,7 +16,7 @@ body {
   background: #141414;
   display: flex;
   justify-content: center;
-  align-items: flex-start;
+  align-items: center;
   flex-wrap: wrap;
   gap: 48px;
   padding: 24px 16px;
@@ -1466,6 +1466,7 @@ body.capturing .device {
 
 body.sidebar-closed {
   padding-left: 16px;
+  padding-right: 16px;
 }
 
 #closeBtn:hover {
