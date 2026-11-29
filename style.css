@@ -921,7 +921,7 @@ img {
   color: #fff;
 }
 
-.resetBtn {
+.sidebar__btn {
   height: 32px;
   padding: 0 12px;
   border: none;
@@ -931,7 +931,7 @@ img {
   font-size: 13px;
 }
 
-.resetBtn:hover {
+.sidebar__btn:hover {
   background: var(--sidebar-red);
 }
 
@@ -1329,12 +1329,12 @@ body.light .themeBtn .i-moon {
   background: #444;
 }
 
-.footBtn.cap {
+.footBtn.captureBtn {
   background: #fff;
   color: #000;
 }
 
-.footBtn.cap:hover:not(:disabled) {
+.footBtn.captureBtn:hover:not(:disabled) {
   background: #e6e6e6;
 }
 
@@ -1386,7 +1386,7 @@ body.light .tabBtn.active::before {
   background: #111;
 }
 
-body.light .resetBtn,
+body.light .sidebar__btn,
 body.light .imgBtn,
 body.light .imgDel,
 body.light .modalBtn {
@@ -1394,7 +1394,7 @@ body.light .modalBtn {
   color: #111;
 }
 
-body.light .resetBtn:hover,
+body.light .sidebar__btn:hover,
 body.light .imgDel:hover,
 body.light .modalBtn.confirm {
   background: var(--sidebar-red);
@@ -1427,12 +1427,12 @@ body.light .footBtn.save:hover:not(:disabled) {
   background: #d8d8d8;
 }
 
-body.light .footBtn.cap {
+body.light .footBtn.captureBtn {
   background: #111;
   color: #fff;
 }
 
-body.light .footBtn.cap:hover:not(:disabled) {
+body.light .footBtn.captureBtn:hover:not(:disabled) {
   background: #333;
 }
 

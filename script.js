@@ -310,16 +310,16 @@
     renderEps();
   });
   $("resetBtn").onclick = function () {
-    $("modal").classList.add("open");
+    $("resetModalOverlay").classList.add("open");
   };
   $("mNo").onclick = function () {
-    $("modal").classList.remove("open");
+    $("resetModalOverlay").classList.remove("open");
   };
   $("mYes").onclick = function () {
     S = JSON.parse(JSON.stringify(DEF));
     fill();
     render();
-    $("modal").classList.remove("open");
+    $("resetModalOverlay").classList.remove("open");
   };
   function setView(v) {
     document
@@ -510,7 +510,7 @@
 
   // ===== 이미지로 저장 (현재 보이는 화면, PNG) =====
   (function () {
-    var btn = $("capBtn"),
+    var btn = $("captureBtn"),
       PAD = 40,
       W = 417,
       H = 876;

@@ -2,7 +2,7 @@
 <html lang="ko">
 
 <head>
-	<meta charset="utf-8">
+	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 	<title>HUNEE Frame: Netflix</title>
 	<link rel="stylesheet"
@@ -49,8 +49,8 @@
 		</nav>
 		<div class="sidebar__main">
 			<header class="sidebar__header">
-				<h1 class="sidebar__title">편집</h1><button class="resetBtn" id="resetBtn" type="button">초기화</button><button
-					class="resetBtn" id="closeBtn" type="button" aria-label="사이드바 닫기">닫기</button>
+				<h1 class="sidebar__title">편집</h1><button class="sidebar__btn" id="resetBtn" type="button">초기화</button><button
+					class="sidebar__btn" id="closeBtn" type="button" aria-label="사이드바 닫기">닫기</button>
 			</header>
 			<div class="sidebar__panels">
 				<section class="tab-panel active" id="panel-home">
@@ -94,13 +94,13 @@
 			</div>
 			<div class="sidebar__foot">
 				<button class="footBtn save" id="saveBtn" type="button">현재 상태 저장</button>
-				<button class="footBtn cap" id="capBtn" type="button">이미지로 저장</button>
+				<button class="footBtn captureBtn" id="captureBtn" type="button">이미지로 저장</button>
 				<p class="savedAt" id="savedAt" aria-live="polite"></p>
 			</div>
 		</div>
 	</aside>
 	<button class="editor-open" id="openBtn" type="button" hidden>편집</button>
-	<div class="modal-overlay" id="modal">
+	<div class="modal-overlay" id="resetModalOverlay">
 		<div class="modal-box">
 			<p class="modal-title">정말 초기화하시겠습니까?</p>
 			<p class="modal-desc">모든 내용이 처음 상태로 되돌아가며 되돌릴 수 없습니다.</p>
